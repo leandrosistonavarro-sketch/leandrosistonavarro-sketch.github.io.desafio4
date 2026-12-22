@@ -4,8 +4,51 @@
     
 .attribution a { color: hsl(228, 45%, 44%); }
 
+header {
+    background: hsl(36, 100%, 99%);
+}
+
+.rnk-container-header {
+    display: flex;
+    flex-direction: column;
+}
+
+.rnk-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 2rem;
+    margin-top: 1.25rem;
+}
+
+.rnk-header-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4rem;
+    align-items: center;
+    margin-top: 1rem;
+    list-style-type: none;
+}
+
+.rnk-header-links {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: hsl(236, 13%, 42%);
+    font-size: 1rem;
+}
+
+.navbar-toggler-icon {
+    background-image: url(../assets/images/icon-menu.svg);
+}
+
+.modal-75 {
+    width: 75vw;
+    margin-left: auto;
+    margin-right: 0rem;
+}
+
 h1 {
-    font-size: 4.5rem;
+    font-size: 4rem;
     font-weight: 800;
     color: hsl(240, 100%, 5%);
 }
@@ -40,14 +83,16 @@ p {
 
 .container-hero-text {
     display: flex;
-    max-width: 52rem;
+    max-width: 53rem;
     margin-top: 2rem;
+    gap: 2rem;
 }
 
 .container-principal {
     display: flex;
-    margin-top: 6rem;
-    margin-bottom: 6rem;
+    margin-top: 3rem;
+    margin-bottom: 4rem;
+    gap: 2rem;
 }
 
 .button-red {
@@ -103,4 +148,76 @@ p {
 .img2 {
     width: 6.5rem;
     height: 8.5rem;
+}
+
+@media screen and (width <= 87.5rem) {
+    header {
+        background: hsl(36, 100%, 99%);
+    }
+
+    .modal-dialog {
+        z-index: 1000;
+    }
+
+    .modal-header {
+        background: hsl(36, 100%, 99%);
+        border-bottom: 0.125rem solid black;
+    }
+
+    .rnk-header-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 0rem;
+        background-color: hsl(36, 100%, 99%);
+        gap: 0rem;
+    }
+
+    .rnk-header {
+        margin-top: 0.75rem;
+        margin-bottom: 0.75rem;
+        padding-left: 1rem;
+    }
+
+    .btn-close {
+        --bs-btn-close-bg: url(../assets/images/icon-menu-close.svg);
+    }
+
+    .rnk-header2-links {
+        padding-bottom: 1.5rem;
+        padding-top: 1.5rem;
+        padding-left: 1.5rem;
+    }
+
+    .modal-body {
+        padding: 0rem;
+    }
+
+    .img1 {
+        max-width: 100%;
+    }
+
+    picture {
+        align-self: center;
+    }
+
+    .container-hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container-principal {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .container-hero-text {
+        flex-direction: column;
+        margin-bottom: 4rem;
+    }
+
+    .container-card {
+        flex-direction: column;
+        align-items: center;
+    }
 }

@@ -10,29 +10,71 @@
 </head>
 <body>
   <header>
-  Home
-  New
-  Popular
-  Trending
-  Categories
+    <div class="rnk-container-header">
+      <div class="container-xxl">
+        <div class="row">
+          <nav class="navbar navbar-expand-xxl rnk-header">
+            <div class="container-fluid">
+              <h1 class="visually-hidden">The Bright Future of Web 3.0?</h1>
+              <img class="img-header" src="assets/images/logo.svg">
+              <div class="modal fade" id="exampleModalToggle" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+                tabindex="-1">
+                <div class="modal-dialog modal-fullscreen modal-75">
+                  <div class="modal-content">
+                    <div class="modal-header">
+                      <h1 class="modal-title fs-5" id="exampleModalToggleLabel"><img class="img-header"
+                          src="assets/images/logo.svg"></h1>
+                      <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body rnk-header-nav">
+                      <li class="rnk-header2-links"><a href="#" class="rnk-header-links">Home</a></li>
+                      <li class="rnk-header2-links"><a href="#" class="rnk-header-links">New</a></li>
+                      <li class="rnk-header2-links"><a href="#" class="rnk-header-links">Popular</a></li>
+                      <li class="rnk-header2-links"><a href="#" class="rnk-header-links">Trending</a></li>
+                      <li class="rnk-header2-links"><a href="#" class="rnk-header-links">Categories</a></li>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+                  <div class="navbar-nav rnk-header-nav">
+                    <li><a href="#" class="rnk-header-links">Home</a></li>
+                    <li><a href="#" class="rnk-header-links">New</a></li>
+                    <li><a href="#" class="rnk-header-links">Popular</a></li>
+                    <li><a href="#" class="rnk-header-links">Trending</a></li>
+                    <li><a href="#" class="rnk-header-links">Categories</a></li>
+                  </div>
+                </div>
+              </div>
+              <button class="navbar-toggler" data-bs-target="#exampleModalToggle" data-bs-toggle="modal"><span
+                  class="navbar-toggler-icon"></span></button>
+            </div>
+          </nav>
+        </div>
+      </div>
+    </div>
   </header>
   <main>
     <div class="container-lg">
       <div class="container-principal">
-        <div class="conteiner-hero col-8">
-          <img class="img1" src="assets/images/image-web-3-desktop.jpg" alt="">
+        <div class="container-hero col-8-xl">
+          <picture>
+            <source media="(max-width: 1400px)" srcset="assets/images/image-web-3-mobile.jpg">
+            <img class="img1" src="assets/images/image-web-3-desktop.jpg" alt="">
+          </picture>
           <div class="container-hero-text">
-            <div class="cont-left col-6">
+            <div class="col-6-xl">
               <h1>The Bright Future of Web 3.0?</h1>
             </div>
-            <div class="cont-right col-6">
+            <div class="col-6-xl">
               <p>We dive into the next evolution of the web that claims to put the power of the platforms back into the hands of
                 the people. But is it really fulfilling its promise?</p>
               <button type="button" class="button-red">Read more</button>
             </div>
           </div>
         </div>
-        <div class="container-news col-4">
+        <div class="container-news col-4-xl">
           <h2>New</h2>
           <div class="text-news">
             <h3> Hydrogen VS Electric Cars</h3>
@@ -80,5 +122,7 @@
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
     Coded by <a href="#">Your Name Here</a>.
   </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="/bootstrap.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
 </body>
 </html>
