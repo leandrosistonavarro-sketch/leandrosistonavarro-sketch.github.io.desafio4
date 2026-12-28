@@ -17,8 +17,8 @@ header {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    margin-bottom: 2rem;
-    margin-top: 1.25rem;
+    margin-block-end: 2rem;
+    margin-block-start: 1.25rem;
 }
 
 .rnk-header-nav {
@@ -26,7 +26,7 @@ header {
     flex-wrap: wrap;
     gap: 4rem;
     align-items: center;
-    margin-top: 1rem;
+    margin-block-start: 1rem;
     list-style-type: none;
 }
 
@@ -43,8 +43,8 @@ header {
 
 .modal-75 {
     width: 75vw;
-    margin-left: auto;
-    margin-right: 0rem;
+    margin-inline-start: auto;
+    margin-inline-end: 0rem;
 }
 
 h1 {
@@ -74,7 +74,7 @@ p {
     color: hsl(5, 85%, 63%);
     font-size: 2.5rem;
     font-weight: 700;
-    margin-bottom: 0rem;
+    margin-block-end: 0rem;
 }
 
 .img1 {
@@ -84,14 +84,14 @@ p {
 .container-hero-text {
     display: flex;
     max-width: 53rem;
-    margin-top: 2rem;
+    margin-block-start: 2rem;
     gap: 2rem;
 }
 
 .container-principal {
     display: flex;
-    margin-top: 3rem;
-    margin-bottom: 4rem;
+    margin-block-start: 3rem;
+    margin-block-end: 4rem;
     gap: 2rem;
 }
 
@@ -104,7 +104,7 @@ p {
     font-weight: 700;
     font-size: 1.2rem;
     letter-spacing: 0.4rem;
-    margin-top: 2rem;
+    margin-block-start: 2rem;
 }
 
 .container-news {
@@ -113,8 +113,8 @@ p {
 }
 
 .text-news {
-    padding-top: 2rem;
-    padding-bottom: 2rem;
+    padding-block-start: 2rem;
+    padding-block-end: 2rem;
 }
 
 .text-news + .text-news {
@@ -167,15 +167,15 @@ p {
     .rnk-header-nav {
         flex-direction: column;
         align-items: flex-start;
-        margin-top: 0rem;
+        margin-block-start: 0rem;
         background-color: hsl(36, 100%, 99%);
         gap: 0rem;
     }
 
     .rnk-header {
-        margin-top: 0.75rem;
-        margin-bottom: 0.75rem;
-        padding-left: 1rem;
+        margin-block-start: 0.75rem;
+        margin-block-end: 0.75rem;
+        padding-inline-start: 1rem;
     }
 
     .btn-close {
@@ -183,9 +183,9 @@ p {
     }
 
     .rnk-header2-links {
-        padding-bottom: 1.5rem;
-        padding-top: 1.5rem;
-        padding-left: 1.5rem;
+        padding-block-end: 1.5rem;
+        padding-block-start: 1.5rem;
+        padding-inline-start: 1.5rem;
     }
 
     .modal-body {
@@ -213,7 +213,7 @@ p {
 
     .container-hero-text {
         flex-direction: column;
-        margin-bottom: 4rem;
+        margin-block-end: 4rem;
     }
 
     .container-card {
